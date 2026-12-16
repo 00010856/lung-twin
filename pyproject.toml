@@ -1,0 +1,15 @@
+[project]
+name = "lungtwin"
+version = "0.1.0"
+description = "A small digital twin of a mechanically ventilated lung: physics model + neural network"
+requires-python = ">=3.10"
+dependencies = ["numpy", "matplotlib", "torch"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

@@ -1,0 +1,70 @@
+{
+  "test": [
+    {
+      "model": "Linear physics",
+      "mae": 1.22,
+      "p95": 4.11,
+      "unsafe_cases": 355,
+      "missed_unsafe": 51,
+      "false_alarms": 5
+    },
+    {
+      "model": "Quadratic physics (true form)",
+      "mae": 0.18,
+      "p95": 0.69,
+      "unsafe_cases": 355,
+      "missed_unsafe": 0,
+      "false_alarms": 2
+    },
+    {
+      "model": "MLP only",
+      "mae": 0.44,
+      "p95": 1.28,
+      "unsafe_cases": 355,
+      "missed_unsafe": 7,
+      "false_alarms": 9
+    },
+    {
+      "model": "Hybrid (physics + MLP)",
+      "mae": 0.21,
+      "p95": 0.68,
+      "unsafe_cases": 355,
+      "missed_unsafe": 2,
+      "false_alarms": 4
+    }
+  ],
+  "ood": [
+    {
+      "model": "Linear physics",
+      "mae": 11.91,
+      "p95": 18.32,
+      "unsafe_cases": 500,
+      "missed_unsafe": 0,
+      "false_alarms": 0
+    },
+    {
+      "model": "Quadratic physics (true form)",
+      "mae": 0.44,
+      "p95": 1.33,
+      "unsafe_cases": 500,
+      "missed_unsafe": 0,
+      "false_alarms": 0
+    },
+    {
+      "model": "MLP only",
+      "mae": 9.43,
+      "p95": 17.79,
+      "unsafe_cases": 500,
+      "missed_unsafe": 0,
+      "false_alarms": 0
+    },
+    {
+      "model": "Hybrid (physics + MLP)",
+      "mae": 1.47,
+      "p95": 3.74,
+      "unsafe_cases": 500,
+      "missed_unsafe": 0,
+      "false_alarms": 0
+    }
+  ]
+}
